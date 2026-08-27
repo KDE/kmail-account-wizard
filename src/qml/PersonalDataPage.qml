@@ -13,7 +13,14 @@ import org.kde.kirigamiaddons.formcard as FormCard
 WizardPage {
     id: root
 
+    property bool loading: false;
+
     title: KI18n.i18nd("accountwizard", "Personal Information")
+
+    LoadingOverlay {
+        parent: root.QQC2.Overlay.overlay
+        loading: root.loading
+    }
 
     nextAction {
         onTriggered: {
@@ -22,10 +29,23 @@ WizardPage {
             SetupManager.fullName = nameField.text;
             SetupManager.email = addressEmailField.text;
             SetupManager.password = passwordField.text;
+            root.loading = true;
             SetupManager.searchConfiguration();
-            root.Kirigami.PageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'ConfigurationSelectionPage'))
         }
         enabled: SetupManager.isValidAddress(addressEmailField.text.trim())
+    }
+
+    Connections {
+        target: SetupManager
+
+        function onAutoConfigFinished(): void {
+            if (!root.loading) {
+                return;
+                // Then the signal wasn't meant to be handled by this page
+            }
+            root.Kirigami.PageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'ConfigurationSelectionPage'))
+            root.loading = false;
+        }
     }
 
     Kirigami.Icon {

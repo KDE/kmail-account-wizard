@@ -27,6 +27,8 @@ ecm_add_qml_module(accountwizard_static
         qml/ConfigurationDelegate.qml
         qml/ConfigurationSelectionPage.qml
         qml/DetailsPage.qml
+        qml/FixPasswordPage.qml
+        qml/LoadingOverlay.qml
         qml/ManualConfigurationPage.qml
         qml/PersonalDataPage.qml
         qml/WizardPage.qml
@@ -39,6 +41,8 @@ ecm_add_qml_module(accountwizard_static
 
         ispdb/configurationmodel.h
         ispdb/configurationmodel.cpp
+        ispdb/logintestjob.h
+        ispdb/logintestjob.cpp
         ispdb/serverconfiguration.h
         ispdb/serverconfiguration.cpp
         ispdbservice.h
@@ -72,6 +76,9 @@ target_link_libraries(
         KPim6::AkonadiCore
         KPim6::MailTransport
         KF6::AccountAutoconfig
+        KPim6::IMAP
+        KF6::POP
+        KPim6::SMTP
         KF6::Mime
         KPim6::IdentityManagementCore
         KF6::I18n
