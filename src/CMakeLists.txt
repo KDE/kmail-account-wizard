@@ -71,6 +71,7 @@ target_link_libraries(
     PUBLIC
         KPim6::AkonadiCore
         KPim6::MailTransport
+        KF6::AccountAutoconfig
         KF6::Mime
         KPim6::IdentityManagementCore
         KF6::I18n

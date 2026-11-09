@@ -5,6 +5,7 @@
 
 #pragma once
 
+#include <KAccountAutoconfigServer>
 #include <KMime/Types>
 #include <MailTransport/Transport>
 #include <QList>
@@ -30,7 +31,7 @@ struct Server {
 
     [[nodiscard]] QStringList tags() const;
 
-    [[nodiscard]] static std::optional<Server> fromDomElement(const QDomElement &element, const KMime::Types::AddrSpec &addrSpec);
+    [[nodiscard]] static std::optional<Server> fromKAccountAutoconfigServer(const KAccountAutoconfigServer &element, const KMime::Types::AddrSpec &addrSpec);
 };
 QDebug operator<<(QDebug d, const Server &t);
 Q_DECLARE_TYPEINFO(Server, Q_RELOCATABLE_TYPE);
