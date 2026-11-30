@@ -10,6 +10,7 @@
   <name xml:lang="ar">مرشد الحساب</name>
   <name xml:lang="bg">Съветник създаване на акаунт</name>
   <name xml:lang="ca">Assistent de comptes</name>
+  <name xml:lang="ca-valencia">Assistent de comptes</name>
   <name xml:lang="cs">Průvodce nastavením účtu</name>
   <name xml:lang="de">Zugangsassistent</name>
   <name xml:lang="en-GB">Account Wizard</name>
@@ -46,6 +47,7 @@
   <summary xml:lang="ar">اضبط الحسابات</summary>
   <summary xml:lang="bg">Конфигуриране на акаунт</summary>
   <summary xml:lang="ca">Configuració de comptes</summary>
+  <summary xml:lang="ca-valencia">Configuració de comptes</summary>
   <summary xml:lang="cs">Nastavit účty</summary>
   <summary xml:lang="de">Postfächer einrichten</summary>
   <summary xml:lang="en-GB">Configure accounts</summary>
@@ -85,6 +87,7 @@
     <p xml:lang="ar">يسمح معالج الحساب بتحرير الحسابات وإنشائها وحذفها. يدعم معالج الحسابات نوع الحساب IMAP/POP3/Kolab. يمكن العثور على معلومات الحساب باستخدام خدمة ispd.</p>
     <p xml:lang="bg">Accountwizard позволява редактиране, създаване, изтриване на акаунти. Accountwizard поддържа IMAP/POP3/Kolab тип акаунт. Информацията за акаунта може да бъде намерена чрез услугата ispd.</p>
     <p xml:lang="ca">L'assistent de comptes permet editar, crear i suprimir comptes. L'assistent admet tipus de comptes IMAP/POP3/Kolab. La informació del compte es pot trobar fent servir el servei «ispd».</p>
+    <p xml:lang="ca-valencia">L'assistent de comptes permet editar, crear i suprimir comptes. L'assistent admet tipus de compte IMAP/POP3/Kolab. La informació del compte es pot trobar fent servir el servei de l'«ispd».</p>
     <p xml:lang="cs">Průvodce účty umožňuje upravovat, vytvářet a mazat účty. Podporuje typy účtů IMAP/POP3/Kolab. Informace o účtu lze najít pomocí služby ispd.</p>
     <p xml:lang="de">Mit dem Zugangsassistenten können Postfächer bearbeitet, erstellt und gelöscht werden. Der Zugangsassistent unterstützt IMAP-, POP- und Kolab-Postfächer. Die Postfachinformationen sind mit dem ispd-Dienst abrufbar.</p>
     <p xml:lang="en-GB">Accountwizard allows you to edit, create, delete accounts. Accountwizard supports IMAP/POP3/Kolab account type. Account information can be found by using ispd service.</p>
@@ -100,7 +103,7 @@
     <p xml:lang="ia">Accountwizard permitte editar, crear, deler contos. Accountwizard supporta typo de conto de IMAP/POP3/Kolab. Information de conto pote esser usate per usar le servicio ispd.</p>
     <p xml:lang="id">Accountwizard memungkinkan untuk mengedit, membuat, menghapus akun. Accountwizard mendukung jenis akun IMAP/POP3/Kolab. Informasi akun dapat ditemukan dengan menggunakan layanan ispd.</p>
     <p xml:lang="it">La procedura guidata per la creazione di account (accountwizard) permette di modificare, creare ed eliminare account. Supporta account di tipo IMAP/POP3/Kolab. Le informazioni sull'account possono essere trovate usando il servizio ispd.</p>
-    <p xml:lang="ka">Accountwizard საშუალება გაძლევთ, ჩაასწოროთ, შექმნათ და წაშალოთ ანგარიშები. AccountWizard-ს აქვს IMAP/POP3/Kolab ანგარიშის ტიპების მხარდაჭერა. ანგარიშის ინფორმაცია ispd სერვისის საშუალებით შეგიძლიათ, იპოვოთ.</p>
+    <p xml:lang="ka">Accountwizard საშუალებას გაძლევთ ცაასწოროთ, შექმნათ და წაშალოთ ანგარიშები. Accountwizard-ს აქვს IMAP/POP3/Kolab-ის ანგარიშების მხარდაჭერა. ანგარისის ინფორმაციის აღმოჩენა ispd სერვისით შეგიძლიათ.</p>
     <p xml:lang="ko">계정 마법사를 사용하여 계정을 편집, 생성, 삭제할 수 있습니다. IMAP/POP3/Kolab 계정을 지원합니다. ispd 서비스를 통해서 계정 정보를 가져올 수 있습니다.</p>
     <p xml:lang="lt">Paskyros vediklis leidžia taisyti, kurti ir ištrinti paskyras. Paskyros vediklis palaiko IMAP/POP3/Kolab paskyros tipus. Informaciją apie paskyrą galima surasti naudojant ispd tarnybą.</p>
     <p xml:lang="lv">„Accountwizard“ ļauj rediģēt, veidot un dzēst kontus. „Accountwizard“ atbalsta IMAP/POP3/„Kolab“ kontus. Konta informāciju tas ļauj atrast, izmantojot „ispd“ pakalpojumu.</p>
