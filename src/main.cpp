@@ -9,7 +9,6 @@
 #include <KDBusService>
 #include <KLocalizedString>
 
-#include <KIconTheme>
 #include <KLocalizedQmlContext>
 #include <QApplication>
 #include <QCommandLineParser>
@@ -23,7 +22,6 @@ using namespace Qt::Literals::StringLiterals;
 
 int main(int argc, char **argv)
 {
-    KIconTheme::initTheme();
     QCoreApplication::setAttribute(Qt::AA_ShareOpenGLContexts);
     QApplication app(argc, argv);
     KLocalizedString::setApplicationDomain(QByteArrayLiteral("accountwizard"));

@@ -84,7 +84,6 @@ target_link_libraries(
     PRIVATE
         accountwizard_static
         accountwizard_staticplugin
-        KF6::IconThemes
         KF6::I18nQml
 )
 
