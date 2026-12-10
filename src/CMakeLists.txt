@@ -57,7 +57,6 @@ target_link_libraries(
         KPim6::MailTransport
         KF6::Mime
         KPim6::IdentityManagementCore
-        KF6::KIOCore
         KF6::WidgetsAddons
         KF6::I18n
         KF6::Crash
