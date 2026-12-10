@@ -119,7 +119,6 @@ set(IDENTITYMANAGEMENT_LIB_VERSION "6.9.40")
 set(KMAILTRANSPORT_LIB_VERSION "6.9.40")
 set(AKONADI_VERSION "6.9.40")
 
-set(KDEPIM_LIB_VERSION "${PIM_VERSION}")
 set(QT_REQUIRED_VERSION "6.9.0")
 find_package(
     Qt6
@@ -129,18 +128,20 @@ find_package(
         Core
         Widgets
         DBus
+        Network
         Test
         Quick
         QuickControls2
+        Xml
 )
-set(PIMCOMMON_LIB_VERSION "6.9.40")
-set(QT6KEYCHAIN_LIB_VERSION "0.15.0")
 
 # Find KF6 package
 find_package(KF6I18n ${KF_MIN_VERSION} CONFIG REQUIRED)
 find_package(KF6DBusAddons ${KF_MIN_VERSION} CONFIG REQUIRED)
 find_package(KF6Crash ${KF_MIN_VERSION} REQUIRED)
 find_package(KF6Codecs ${KF_MIN_VERSION} REQUIRED)
+find_package(KF6Config ${KF_MIN_VERSION} CONFIG REQUIRED)
+find_package(KF6ConfigWidgets ${KF_MIN_VERSION} CONFIG REQUIRED)
 find_package(KF6Mime ${KF_MIN_VERSION} CONFIG REQUIRED)
 find_package(KPim6Akonadi ${AKONADI_VERSION} CONFIG REQUIRED)
 find_package(KPim6IdentityManagementCore ${IDENTITYMANAGEMENT_LIB_VERSION} CONFIG REQUIRED)
@@ -163,17 +164,6 @@ include_directories(
 
 qt_policy(SET QTP0001 NEW)
 
-find_package(Qt6Keychain ${QT6KEYCHAIN_LIB_VERSION} CONFIG)
-set_package_properties(
-    Qt6Keychain
-    PROPERTIES
-        DESCRIPTION
-            "Provides support for secure credentials storage"
-        URL
-            "https://github.com/frankosterfeld/qtkeychain"
-        TYPE
-            OPTIONAL
-)
 if(ECM_VERSION VERSION_GREATER_EQUAL "6.33.0")
     add_compile_definitions(QT_ENABLE_STRICT_MODE_UP_TO=0x060C00)
 else()
