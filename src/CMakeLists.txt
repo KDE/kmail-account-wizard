@@ -53,18 +53,14 @@ target_link_libraries(
     accountwizard_static
     PUBLIC
         KPim6::AkonadiCore
-        KPim6::AkonadiWidgets
         KPim6::MailTransport
         KF6::Mime
         KPim6::IdentityManagementCore
-        KF6::KIOCore
-        KF6::WidgetsAddons
         KF6::I18n
         KF6::Crash
         KF6::DBusAddons
         KF6::Codecs
         Qt::Xml
-        Qt::Quick
         Qt::QuickControls2
 )
 
@@ -86,6 +82,7 @@ target_link_libraries(
         accountwizard_staticplugin
         KF6::IconThemes
         KF6::I18nQml
+        KF6::ConfigWidgets
 )
 
 if(BUILD_TESTING)
