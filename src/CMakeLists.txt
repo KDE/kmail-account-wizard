@@ -56,8 +56,6 @@ target_link_libraries(
         KPim6::MailTransport
         KF6::Mime
         KPim6::IdentityManagementCore
-        KF6::ConfigCore
-        KF6::ConfigWidgets
         KF6::I18n
         KF6::Crash
         KF6::DBusAddons
@@ -65,7 +63,6 @@ target_link_libraries(
         Qt::Network
         Qt::Widgets
         Qt::Xml
-        Qt::Quick
         Qt::QuickControls2
 )
 
@@ -86,6 +83,7 @@ target_link_libraries(
         accountwizard_static
         accountwizard_staticplugin
         KF6::I18nQml
+        KF6::ConfigWidgets
 )
 
 if(BUILD_TESTING)
