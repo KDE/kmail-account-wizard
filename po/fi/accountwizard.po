@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: accountwizard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 01:07+0000\n"
+"POT-Creation-Date: 2026-12-11 01:06+0000\n"
 "PO-Revision-Date: 2026-11-06 19:04+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -150,44 +150,44 @@ msgstr "Määritys löytyi tunnetusta tiedostosta."
 msgid "Configuration found in Mozilla FAI Database."
 msgstr "Määritys löytyi Mozillan FAI-tietokannasta."
 
-#: main.cpp:38
+#: main.cpp:36
 #, kde-format
 msgid "Account Assistant"
 msgstr "Tiliavustaja"
 
-#: main.cpp:40
+#: main.cpp:38
 #, kde-format
 msgid "Helps setting up PIM accounts"
 msgstr "Auttaa asettamaan PIM-tilejä"
 
-#: main.cpp:42
+#: main.cpp:40
 #, kde-format
 msgid "© 2009-2025 the Akonadi developers"
 msgstr "© 2009–2025 Akonadin kehittäjät"
 
-#: main.cpp:45
+#: main.cpp:43
 #, kde-format
 msgctxt "@info:credit"
 msgid "Volker Krause"
 msgstr "Volker Krause"
 
-#: main.cpp:45
+#: main.cpp:43
 #, kde-format
 msgid "Author"
 msgstr "Tekijä"
 
-#: main.cpp:46
+#: main.cpp:44
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: main.cpp:46 main.cpp:47
+#: main.cpp:44 main.cpp:45
 #, kde-format
 msgid "Maintainer"
 msgstr "Ylläpitäjä"
 
-#: main.cpp:47
+#: main.cpp:45
 #, kde-format
 msgctxt "@info:credit"
 msgid "Carl Schwan"

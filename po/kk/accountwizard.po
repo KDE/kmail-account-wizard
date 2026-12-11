@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-15 01:07+0000\n"
+"POT-Creation-Date: 2026-12-11 01:06+0000\n"
 "PO-Revision-Date: 2013-09-22 04:25+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -156,47 +156,47 @@ msgstr ""
 msgid "Configuration found in Mozilla FAI Database."
 msgstr "Баптауын қарастыру: Mozilla деректер қоры"
 
-#: main.cpp:38
+#: main.cpp:36
 #, kde-format
 msgid "Account Assistant"
 msgstr "Тіркелгі құру көмекшісі"
 
-#: main.cpp:40
+#: main.cpp:38
 #, kde-format
 msgid "Helps setting up PIM accounts"
 msgstr "PIM тіркелгілерін баптауға көмек"
 
-#: main.cpp:42
+#: main.cpp:40
 #, fuzzy, kde-format
 #| msgid "(c) 2009 the Akonadi developers"
 msgid "© 2009-2025 the Akonadi developers"
 msgstr "(c) 2009 Akonadi құрастырушылары"
 
-#: main.cpp:45
+#: main.cpp:43
 #, fuzzy, kde-format
 #| msgid "Volker Krause"
 msgctxt "@info:credit"
 msgid "Volker Krause"
 msgstr "Volker Krause"
 
-#: main.cpp:45
+#: main.cpp:43
 #, kde-format
 msgid "Author"
 msgstr "Авторы"
 
-#: main.cpp:46
+#: main.cpp:44
 #, fuzzy, kde-format
 #| msgid "Laurent Montel"
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: main.cpp:46 main.cpp:47
+#: main.cpp:44 main.cpp:45
 #, kde-format
 msgid "Maintainer"
 msgstr ""
 
-#: main.cpp:47
+#: main.cpp:45
 #, kde-format
 msgctxt "@info:credit"
 msgid "Carl Schwan"
