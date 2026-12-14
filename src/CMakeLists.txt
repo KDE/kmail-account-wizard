@@ -2,16 +2,31 @@
 # SPDX-FileCopyrightText: 2023-2026 Laurent Montel <montel@kde.org>
 # SPDX-License-Identifier: BSD-3-Clause
 
-## Static lib target
-qt_add_library(accountwizard_static STATIC)
+## Static library, linked into the QML plugin and the autotests
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+add_library(accountwizard_static STATIC)
 
-qt_add_qml_module(accountwizard_static
+# Pre-created so that the plugin is a loadable module despite the static backing target
+qt_add_plugin(accountwizardplugin SHARED
+    PLUGIN_TYPE qml_plugin
+    CLASS_NAME org_kde_pim_accountwizardPlugin
+)
+
+ecm_add_qml_module(accountwizard_static
     URI org.kde.pim.accountwizard
+    GENERATE_PLUGIN_SOURCE
+    PLUGIN_TARGET accountwizardplugin
+    CLASS_NAME org_kde_pim_accountwizardPlugin
+    DEPENDENCIES
+        QtQuick
+        org.kde.kirigami
+        org.kde.kirigamiaddons.formcard
+        org.kde.ki18n
     QML_FILES
+        qml/AccountWizardWindow.qml
         qml/ConfigurationDelegate.qml
         qml/ConfigurationSelectionPage.qml
         qml/DetailsPage.qml
-        qml/Main.qml
         qml/ManualConfigurationPage.qml
         qml/PersonalDataPage.qml
         qml/WizardPage.qml
@@ -37,6 +52,8 @@ qt_add_qml_module(accountwizard_static
     VERSION
         1.0
 )
+
+target_compile_definitions(accountwizard_static PRIVATE TRANSLATION_DOMAIN="accountwizard")
 
 include_directories(ispdb)
 
@@ -75,15 +92,23 @@ if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
     )
 endif()
 
+ecm_finalize_qml_module(accountwizard_static DESTINATION ${KDE_INSTALL_QMLDIR})
+
 ## Binary target
 add_executable(accountwizard main.cpp)
 target_link_libraries(
     accountwizard
     PRIVATE
-        accountwizard_static
-        accountwizard_staticplugin
-        KF6::I18nQml
+        KPim6::AkonadiCore
         KF6::ConfigWidgets
+        KF6::CoreAddons
+        KF6::Crash
+        KF6::DBusAddons
+        KF6::I18n
+        KF6::I18nQml
+        Qt::Widgets
+        Qt::Quick
+        Qt::QuickControls2
 )
 
 if(BUILD_TESTING)

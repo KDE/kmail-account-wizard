@@ -94,7 +94,7 @@ T.RadioDelegate {
 
                 QQC2.Label {
                     font.bold: true
-                    text: KI18n.i18n("Incoming")
+                    text: KI18n.i18nd("accountwizard", "Incoming")
                 }
 
                 RowLayout {
@@ -115,7 +115,7 @@ T.RadioDelegate {
                         id: incomingHostHoverHandler
                     }
 
-                    QQC2.ToolTip.text: KI18n.i18n("This hostname contains non-ASCII characters.")
+                    QQC2.ToolTip.text: KI18n.i18nd("accountwizard", "This hostname contains non-ASCII characters.")
                     QQC2.ToolTip.visible: incomingHostHoverHandler.hovered && root.nonAsciiRegex.test(root.incomingHost)
                     QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 
@@ -135,7 +135,7 @@ T.RadioDelegate {
 
                 QQC2.Label {
                     font.bold: true
-                    text: KI18n.i18n("Outgoing")
+                    text: KI18n.i18nd("accountwizard", "Outgoing")
                     visible: root.outgoingTags.length > 0
                 }
 
@@ -157,7 +157,7 @@ T.RadioDelegate {
                         id: outgoingHostHoverHandler
                     }
 
-                    QQC2.ToolTip.text: KI18n.i18n("This hostname contains non-ASCII characters.")
+                    QQC2.ToolTip.text: KI18n.i18nd("accountwizard", "This hostname contains non-ASCII characters.")
                     QQC2.ToolTip.visible: outgoingHostHoverHandler.hovered && root.nonAsciiRegex.test(root.outgoingHost)
                     QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
 

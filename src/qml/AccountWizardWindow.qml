@@ -19,7 +19,7 @@ Kirigami.ApplicationWindow {
         globalToolBar {
             style: Kirigami.ApplicationHeaderStyle.ToolBar
             showNavigationButtons:
-            if (applicationWindow().pageStack.currentIndex > 0 && pageStack.currentItem.previousAction.visible) {
+            if (root.pageStack.currentIndex > 0 && pageStack.currentItem.previousAction.visible) {
                 Kirigami.ApplicationHeaderStyle.ShowBackButton
             } else {
                 0

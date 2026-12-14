@@ -14,15 +14,15 @@ import org.kde.kirigamiaddons.components as Component
 WizardPage {
     id: root
 
-    title: KI18n.i18nc("@title:group", "Configuration Selection")
+    title: KI18n.i18ndc("accountwizard", "@title:group", "Configuration Selection")
 
     nextAction {
         enabled: configurationGroup.checkedButton !== null
         onTriggered: {
             if (configurationGroup.checkedButton === configureManual) {
-                applicationWindow().pageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'ManualConfigurationPage'));
+                root.Kirigami.PageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'ManualConfigurationPage'));
             } else {
-                applicationWindow().pageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'DetailsPage'));
+                root.Kirigami.PageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'DetailsPage'));
                 SetupManager.configurationModel.createAutomaticAccount(configurationGroup.checkedButton.index, ConsoleLog, calendarCheck.checked);
             }
         }
@@ -37,7 +37,7 @@ WizardPage {
     }
 
     FormCard.FormHeader {
-        title: KI18n.i18n("Available configurations")
+        title: KI18n.i18nd("accountwizard", "Available configurations")
     }
 
     FormCard.FormCard {
@@ -56,7 +56,7 @@ WizardPage {
                 Kirigami.PlaceholderMessage {
                     anchors.centerIn: parent
                     width: parent.width - Kirigami.Units.gridUnit * 2
-                    text: KI18n.i18n("No configuration found from the internet for this server.")
+                    text: KI18n.i18nd("accountwizard", "No configuration found from the internet for this server.")
                 }
             }
 
@@ -82,7 +82,7 @@ WizardPage {
 
         FormCard.FormRadioDelegate {
             id: configureManual
-            text: KI18n.i18n("Manual Configuration")
+            text: KI18n.i18nd("accountwizard", "Manual Configuration")
 
             checked: SetupManager.noConfigFound
 
@@ -92,7 +92,7 @@ WizardPage {
 
     FormCard.FormHeader {
         visible: calendarContactCard.visible
-        title: KI18n.i18nc("@title:group", "Calendar and Contacts")
+        title: KI18n.i18ndc("accountwizard", "@title:group", "Calendar and Contacts")
     }
 
     FormCard.FormCard {
@@ -103,7 +103,7 @@ WizardPage {
         FormCard.FormSwitchDelegate {
             id: calendarCheck
 
-            text: KI18n.i18nc("@option:check", "Enable calendar and contact integration")
+            text: KI18n.i18ndc("accountwizard", "@option:check", "Enable calendar and contact integration")
             checked: visible
         }
     }

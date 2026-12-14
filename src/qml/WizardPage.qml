@@ -13,14 +13,14 @@ FormCard.FormCardPage {
 
     readonly property Kirigami.Action previousAction: Kirigami.Action {
         icon.name: 'go-previous-symbolic'
-        text: KI18n.i18nc("@action:button", "Previous")
-        visible: applicationWindow().pageStack.depth > 1
-        onTriggered: applicationWindow().pageStack.pop();
+        text: KI18n.i18ndc("accountwizard", "@action:button", "Previous")
+        visible: (root.Kirigami.PageStack.pageStack?.depth ?? 0) > 1
+        onTriggered: root.Kirigami.PageStack.pop();
     }
 
     readonly property Kirigami.Action nextAction: Kirigami.Action {
         icon.name: 'go-next-symbolic'
-        text: KI18n.i18nc("@action:button", "Next")
+        text: KI18n.i18ndc("accountwizard", "@action:button", "Next")
     }
 
     footer: QQC2.ToolBar {

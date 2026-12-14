@@ -13,7 +13,7 @@ import org.kde.kirigamiaddons.formcard as FormCard
 WizardPage {
     id: root
 
-    title: KI18n.i18n("Personal Information")
+    title: KI18n.i18nd("accountwizard", "Personal Information")
 
     nextAction {
         onTriggered: {
@@ -23,7 +23,7 @@ WizardPage {
             SetupManager.email = addressEmailField.text;
             SetupManager.password = passwordField.text;
             SetupManager.searchConfiguration();
-            applicationWindow().pageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'ConfigurationSelectionPage'))
+            root.Kirigami.PageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'ConfigurationSelectionPage'))
         }
         enabled: SetupManager.isValidAddress(addressEmailField.text.trim())
     }
@@ -38,7 +38,7 @@ WizardPage {
     }
 
     Kirigami.Heading {
-        text: KI18n.i18n("Connect your Email Account")
+        text: KI18n.i18nd("accountwizard", "Connect your Email Account")
 
         Layout.alignment: Qt.AlignHCenter
         Layout.topMargin: Kirigami.Units.largeSpacing
@@ -46,14 +46,14 @@ WizardPage {
     }
 
     FormCard.FormSectionText {
-        text: KI18n.i18n("To use your current email address fill in your credentials. This wizard will automatically search for a working and recommended server configuration. Only the domain name part of the e-mail address will be sent over the Internet.")
+        text: KI18n.i18nd("accountwizard", "To use your current email address fill in your credentials. This wizard will automatically search for a working and recommended server configuration. Only the domain name part of the e-mail address will be sent over the Internet.")
     }
 
     FormCard.FormCard {
         FormCard.FormTextFieldDelegate {
             id: nameField
-            label: KI18n.i18n("Full name:")
-            placeholderText: KI18n.i18nc("Generic name", "John Smith")
+            label: KI18n.i18nd("accountwizard", "Full name:")
+            placeholderText: KI18n.i18ndc("accountwizard", "Generic name", "John Smith")
             text: SetupManager.fullName
             onTextEdited: SetupManager.fullName = text
         }
@@ -62,8 +62,8 @@ WizardPage {
 
         FormCard.FormTextFieldDelegate {
             id: addressEmailField
-            label: KI18n.i18n("E-mail address:")
-            placeholderText: KI18n.i18nc("Generic email address", "boss@example.corp")
+            label: KI18n.i18nd("accountwizard", "E-mail address:")
+            placeholderText: KI18n.i18ndc("accountwizard", "Generic email address", "boss@example.corp")
             text: SetupManager.email
             onTextChanged: {
                 SetupManager.email = text;
@@ -81,7 +81,7 @@ WizardPage {
 
         FormCard.FormPasswordFieldDelegate {
             id: passwordField
-            label: KI18n.i18n("Password (optional):")
+            label: KI18n.i18nd("accountwizard", "Password (optional):")
             onTextChanged: SetupManager.password = text
             onAccepted: nextAction.trigger()
         }

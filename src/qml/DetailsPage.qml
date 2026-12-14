@@ -13,20 +13,20 @@ import org.kde.kirigamiaddons.formcard as FormCard
 WizardPage {
     id: root
 
-    title: KI18n.i18nc("@title:group", "Details")
+    title: KI18n.i18ndc("accountwizard", "@title:group", "Details")
 
     previousAction {
         visible: false
     }
 
     nextAction {
-        text: KI18n.i18nc("@action:button", "Finish")
+        text: KI18n.i18ndc("accountwizard", "@action:button", "Finish")
         icon.name: 'dialog-ok'
-        onTriggered: Qt.quit();
+        onTriggered: root.QQC2.ApplicationWindow.window.close();
     }
 
     FormCard.FormHeader {
-        title: KI18n.i18n("Details")
+        title: KI18n.i18nd("accountwizard", "Details")
     }
 
     FormCard.FormCard {
@@ -53,7 +53,7 @@ WizardPage {
             id: placeholder
 
             visible: repeater.count === 0
-            text: KI18n.i18nc("Placeholder", "No details available.")
+            text: KI18n.i18ndc("accountwizard", "Placeholder", "No details available.")
             textItem.wrapMode: Text.WordWrap
         }
     }

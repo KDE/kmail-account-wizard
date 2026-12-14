@@ -64,7 +64,7 @@ int main(int argc, char **argv)
 
     KLocalization::setupLocalizedContext(&engine);
 
-    engine.loadFromModule("org.kde.pim.accountwizard", "Main");
+    engine.loadFromModule("org.kde.pim.accountwizard", "AccountWizardWindow");
 
     // Exit on QML load error.
     if (engine.rootObjects().isEmpty()) {

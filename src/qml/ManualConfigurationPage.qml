@@ -13,19 +13,19 @@ import org.kde.kirigamiaddons.formcard as FormCard
 WizardPage {
     id: root
 
-    title: KI18n.i18n("Manual Configuration")
+    title: KI18n.i18nd("accountwizard", "Manual Configuration")
 
     actions: Kirigami.Action {
-        text: KI18n.i18n("Recheck")
+        text: KI18n.i18nd("accountwizard", "Recheck")
         checked: true
         onTriggered: manualConfiguration.checkServer()
         enabled: manualConfiguration.configurationIsValid && !manualConfiguration.serverTestInProgress
     }
 
     nextAction {
-        text: KI18n.i18n("Create Account")
+        text: KI18n.i18nd("accountwizard", "Create Account")
         onTriggered: {
-            applicationWindow().pageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'DetailsPage'));
+            root.Kirigami.PageStack.push(Qt.createComponent('org.kde.pim.accountwizard', 'DetailsPage'));
             manualConfiguration.save(ConsoleLog);
         }
         enabled: manualConfiguration.configurationIsValid
@@ -65,13 +65,13 @@ WizardPage {
 
 
     FormCard.FormHeader {
-        title: KI18n.i18n("Incoming Server Parameters")
+        title: KI18n.i18nd("accountwizard", "Incoming Server Parameters")
     }
 
     FormCard.FormCard {
         FormCard.FormTextFieldDelegate {
             id: manualIncomingHostName
-            label: KI18n.i18n("Incoming server:")
+            label: KI18n.i18nd("accountwizard", "Incoming server:")
             inputMethodHints: Qt.ImhUrlCharactersOnly
             text: manualConfiguration.incomingHostName;
             onTextChanged: {
@@ -83,12 +83,12 @@ WizardPage {
 
         FormCard.FormComboBoxDelegate {
             id: manualIncomingProtocol
-            text: KI18n.i18n("Protocol:")
+            text: KI18n.i18nd("accountwizard", "Protocol:")
             textRole: "text"
             valueRole: "value"
             model: [
-                { value: AccountConfiguration.IMAP, text: KI18n.i18n("IMAP") },
-                { value: AccountConfiguration.POP3, text: KI18n.i18n("POP3") },
+                { value: AccountConfiguration.IMAP, text: KI18n.i18nd("accountwizard", "IMAP") },
+                { value: AccountConfiguration.POP3, text: KI18n.i18nd("accountwizard", "POP3") },
             ]
             Binding {
                 target: manualIncomingProtocol
@@ -105,7 +105,7 @@ WizardPage {
 
         FormCard.FormSpinBoxDelegate {
             id: manualIncomingPort
-            label: KI18n.i18n("Port:")
+            label: KI18n.i18nd("accountwizard", "Port:")
             value: manualConfiguration.incomingPort
             from: 1
             to: 65535
@@ -116,13 +116,13 @@ WizardPage {
 
         FormCard.FormComboBoxDelegate {
             id: manualIncomingSecurity
-            text: KI18n.i18n("Security:")
+            text: KI18n.i18nd("accountwizard", "Security:")
             textRole: "text"
             valueRole: "value"
             model: [
-                { value: Transport.SSL, text: KI18n.i18n("SSL/TLS (recommended)") },
-                { value: Transport.TLS, text: KI18n.i18n("StartTLS") },
-                { value: Transport.None, text: KI18n.i18n("None") }
+                { value: Transport.SSL, text: KI18n.i18nd("accountwizard", "SSL/TLS (recommended)") },
+                { value: Transport.TLS, text: KI18n.i18nd("accountwizard", "StartTLS") },
+                { value: Transport.None, text: KI18n.i18nd("accountwizard", "None") }
             ]
             Binding {
                 target: manualIncomingSecurity
@@ -139,23 +139,23 @@ WizardPage {
 
         FormCard.FormComboBoxDelegate {
             id: manualIncomingAuthenticationMethod
-            text: KI18n.i18n("Authentication Method:")
+            text: KI18n.i18nd("accountwizard", "Authentication Method:")
             textRole: "text"
             valueRole: "value"
 
             model: {
                 let model = [
-                       { value: Transport.CLEAR, text: KI18n.i18n("Normal Password") },
-                       { value: Transport.PLAIN, text: KI18n.i18n("PLAIN") },
-                       { value: Transport.LOGIN, text: KI18n.i18n("LOGIN") },
-                       { value: Transport.CRAM_MD5, text: KI18n.i18n("CRAM-MD5") },
-                       { value: Transport.DIGEST_MD5, text: KI18n.i18n("DIGEST-MD5") },
-                       { value: Transport.NTLM, text: KI18n.i18n("NTLM") },
-                       { value: Transport.GSSAPI, text: KI18n.i18n("Kerberos / GSSAPI") },
-                       { value: Transport.XOAUTH2, text: KI18n.i18n("XOAuth (Gmail)") },
+                       { value: Transport.CLEAR, text: KI18n.i18nd("accountwizard", "Normal Password") },
+                       { value: Transport.PLAIN, text: KI18n.i18nd("accountwizard", "PLAIN") },
+                       { value: Transport.LOGIN, text: KI18n.i18nd("accountwizard", "LOGIN") },
+                       { value: Transport.CRAM_MD5, text: KI18n.i18nd("accountwizard", "CRAM-MD5") },
+                       { value: Transport.DIGEST_MD5, text: KI18n.i18nd("accountwizard", "DIGEST-MD5") },
+                       { value: Transport.NTLM, text: KI18n.i18nd("accountwizard", "NTLM") },
+                       { value: Transport.GSSAPI, text: KI18n.i18nd("accountwizard", "Kerberos / GSSAPI") },
+                       { value: Transport.XOAUTH2, text: KI18n.i18nd("accountwizard", "XOAuth (Gmail)") },
                 ];
                 if (manualConfiguration.incomingProtocol == AccountConfiguration.POP3) {
-                    model.push({ value: Transport.APOP, text: KI18n.i18n("APOP") });
+                    model.push({ value: Transport.APOP, text: KI18n.i18nd("accountwizard", "APOP") });
                 }
                 return model;
             }
@@ -174,7 +174,7 @@ WizardPage {
 
         FormCard.FormTextFieldDelegate {
             id: manualIncomingUserName
-            label: KI18n.i18n("Username:")
+            label: KI18n.i18nd("accountwizard", "Username:")
             inputMethodHints: Qt.ImhUrlCharactersOnly
             text: manualConfiguration.incomingUserName
             onTextChanged: {
@@ -189,7 +189,7 @@ WizardPage {
         FormCard.FormCheckDelegate {
             id: disconnectedModeEnabled
             visible: manualConfiguration.hasDisconnectedMode
-            text: KI18n.i18n("Download all messages for offline use")
+            text: KI18n.i18nd("accountwizard", "Download all messages for offline use")
             onCheckedChanged: {
                 manualConfiguration.disconnectedModeEnabled = checked
             }
@@ -198,14 +198,14 @@ WizardPage {
     }
 
     FormCard.FormHeader {
-        title: KI18n.i18n("Outgoing Server Parameters")
+        title: KI18n.i18nd("accountwizard", "Outgoing Server Parameters")
     }
 
     FormCard.FormCard {
 
         FormCard.FormTextFieldDelegate {
             id: manualOutgoingHostName
-            label: KI18n.i18n("Outgoing server:")
+            label: KI18n.i18nd("accountwizard", "Outgoing server:")
             inputMethodHints: Qt.ImhUrlCharactersOnly
             text: manualConfiguration.mailTransport.host
             onTextChanged: {
@@ -218,7 +218,7 @@ WizardPage {
 
         FormCard.FormSpinBoxDelegate {
             id: manualOutgoingPort
-            label: KI18n.i18n("Port:")
+            label: KI18n.i18nd("accountwizard", "Port:")
             value: manualConfiguration.mailTransport.port
             from: 1
             to: 65535
@@ -232,13 +232,13 @@ WizardPage {
 
         FormCard.FormComboBoxDelegate {
             id: manualOutgoingSecurity
-            text: KI18n.i18n("Security:")
+            text: KI18n.i18nd("accountwizard", "Security:")
             textRole: "text"
             valueRole: "value"
             model: [
-                { value: Transport.None, text: KI18n.i18n("None") },
-                { value: Transport.SSL, text: KI18n.i18n("SSL/TLS (recommended)") },
-                { value: Transport.TLS, text: KI18n.i18n("StartTLS") }
+                { value: Transport.None, text: KI18n.i18nd("accountwizard", "None") },
+                { value: Transport.SSL, text: KI18n.i18nd("accountwizard", "SSL/TLS (recommended)") },
+                { value: Transport.TLS, text: KI18n.i18nd("accountwizard", "StartTLS") }
             ]
             Binding {
                 target: manualOutgoingSecurity
@@ -255,18 +255,18 @@ WizardPage {
 
         FormCard.FormComboBoxDelegate {
             id: manualOutgoingAuthenticationMethod
-            text: KI18n.i18n("Authentication Method:")
+            text: KI18n.i18nd("accountwizard", "Authentication Method:")
             textRole: "text"
             valueRole: "value"
             model: [
-                { value: Transport.CLEAR, text: KI18n.i18n("Clear text") },
-                { value: Transport.PLAIN, text: KI18n.i18n("PLAIN") },
-                { value: Transport.LOGIN, text: KI18n.i18n("LOGIN") },
-                { value: Transport.CRAM_MD5, text: KI18n.i18n("CRAM-MD5") },
-                { value: Transport.DIGEST_MD5, text: KI18n.i18n("DIGEST-MD5") },
-                { value: Transport.NTLM, text: KI18n.i18n("NTLM") },
-                { value: Transport.GSSAPI, text: KI18n.i18n("GSSAPI") },
-                { value: Transport.XOAUTH2, text: KI18n.i18n("XOAuth (Gmail)") },
+                { value: Transport.CLEAR, text: KI18n.i18nd("accountwizard", "Clear text") },
+                { value: Transport.PLAIN, text: KI18n.i18nd("accountwizard", "PLAIN") },
+                { value: Transport.LOGIN, text: KI18n.i18nd("accountwizard", "LOGIN") },
+                { value: Transport.CRAM_MD5, text: KI18n.i18nd("accountwizard", "CRAM-MD5") },
+                { value: Transport.DIGEST_MD5, text: KI18n.i18nd("accountwizard", "DIGEST-MD5") },
+                { value: Transport.NTLM, text: KI18n.i18nd("accountwizard", "NTLM") },
+                { value: Transport.GSSAPI, text: KI18n.i18nd("accountwizard", "GSSAPI") },
+                { value: Transport.XOAUTH2, text: KI18n.i18nd("accountwizard", "XOAuth (Gmail)") },
             ]
             Binding {
                 target: manualOutgoingAuthenticationMethod
@@ -283,7 +283,7 @@ WizardPage {
 
         FormCard.FormTextFieldDelegate {
             id: manualOutgoingUserName
-            label: KI18n.i18n("Username:")
+            label: KI18n.i18nd("accountwizard", "Username:")
             inputMethodHints: Qt.ImhUrlCharactersOnly
             text: manualConfiguration.mailTransport.userName
             onTextChanged: {
