@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: BSD-3-Clause
 
 set(PIM_VERSION "6.9.40")
-cmake_minimum_required(VERSION 3.29)
+cmake_minimum_required(VERSION 3.30)
 project(kmail-account-wizard VERSION ${PIM_VERSION})
 set(KDEPIM_LIB_SOVERSION "6")
 
