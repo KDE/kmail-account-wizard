@@ -3,13 +3,14 @@
 #
 # Einars Sprugis <einars8@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 01:06+0000\n"
-"PO-Revision-Date: 2025-09-24 15:19+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -63,7 +64,7 @@ msgstr "Pasta transporta konta iestatīšana ir pabeigta: %1"
 #, kde-format
 msgctxt "log entry content"
 msgid "Host:"
-msgstr "Saimniekdators:"
+msgstr "Resursdators:"
 
 #: accountconfiguration.cpp:237
 #, kde-format
@@ -161,7 +162,7 @@ msgstr "Palīdz iestatīt PIM kontus"
 #: main.cpp:40
 #, kde-format
 msgid "© 2009-2025 the Akonadi developers"
-msgstr "© 2009—2025 „Akonadi“ izstrādātāji"
+msgstr "© 2009–2025 „Akonadi“ izstrādātāji"
 
 #: main.cpp:43
 #, kde-format
@@ -199,7 +200,7 @@ msgstr "Ienākošās"
 #: qml/ConfigurationDelegate.qml:118 qml/ConfigurationDelegate.qml:160
 #, kde-format
 msgid "This hostname contains non-ASCII characters."
-msgstr ""
+msgstr "Šis resursdatora nosaukums satur ne-ASCII rakstzīmes."
 
 #: qml/ConfigurationDelegate.qml:138
 #, kde-format
@@ -243,7 +244,7 @@ msgstr "Ieslēgt kalendāra un kontaktu integrāciju"
 #, kde-format
 msgctxt "@title:group"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: qml/DetailsPage.qml:23
 #, kde-format
@@ -254,13 +255,13 @@ msgstr "Pabeigt"
 #: qml/DetailsPage.qml:29
 #, kde-format
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: qml/DetailsPage.qml:56
 #, kde-format
 msgctxt "Placeholder"
 msgid "No details available."
-msgstr "Informācija nav pieejama"
+msgstr "Sīkāka informācija nav pieejama."
 
 #: qml/ManualConfigurationPage.qml:19
 #, kde-format
@@ -300,7 +301,7 @@ msgstr "Drošība:"
 #: qml/ManualConfigurationPage.qml:123 qml/ManualConfigurationPage.qml:240
 #, kde-format
 msgid "SSL/TLS (recommended)"
-msgstr "SSL/TLS (rekomendēts)"
+msgstr "SSL/TLS (ieteicams)"
 
 #: qml/ManualConfigurationPage.qml:125 qml/ManualConfigurationPage.qml:239
 #, kde-format
@@ -365,7 +366,7 @@ msgstr "Lietotājvārds:"
 #: qml/ManualConfigurationPage.qml:192
 #, kde-format
 msgid "Download all messages for offline use"
-msgstr "Lejupielādēt visus ziņojumus izmantošanai nesaistē"
+msgstr "Lejupielādēt visas vēstules izmantošanai bezsaistē"
 
 #: qml/ManualConfigurationPage.qml:201
 #, kde-format
