@@ -8,6 +8,11 @@
 #include "accountwizard_debug.h"
 #include "consolelog.h"
 #include "servertest.h"
+#include <Akonadi/AgentManager>
+#include <Akonadi/AgentType>
+#include <Akonadi/ServerManager>
+#include <KConfig>
+#include <KConfigGroup>
 #include <KIdentityManagementCore/IdentityManager>
 #include <KLocalizedString>
 #include <MailTransport/TransportManager>
@@ -157,10 +162,45 @@ Resource::ResourceInfo AccountConfiguration::createGmailResource() const
     return info;
 }
 
+static bool googleResourceExists(const Resource::ResourceInfo &info, const ConsoleLog *consoleLog)
+{
+    const auto account = info.settings.value(u"Account"_s).toString().trimmed();
+    if (account.isEmpty()) {
+        return false;
+    }
+
+    const auto pending = consoleLog->findChildren<Resource *>(Qt::FindDirectChildrenOnly);
+    for (const auto *resource : pending) {
+        const auto other = resource->resourceInfo();
+        if (other.typeIdentifier == info.typeIdentifier && other.settings.value(u"Account"_s).toString().trimmed().compare(account, Qt::CaseInsensitive) == 0) {
+            return true;
+        }
+    }
+
+    const auto instances = Akonadi::AgentManager::self()->instances();
+    for (const auto &instance : instances) {
+        if (instance.type().identifier() != info.typeIdentifier) {
+            continue;
+        }
+        const KConfig config(Akonadi::ServerManager::addNamespace(instance.identifier()) + u"rc"_s, KConfig::SimpleConfig);
+        const auto existing = config.group(u"General"_s).readEntry("Account", QString());
+        if (existing.trimmed().compare(account, Qt::CaseInsensitive) == 0) {
+            return true;
+        }
+    }
+    return false;
+}
+
 void AccountConfiguration::generateResource(const Resource::ResourceInfo &info, ConsoleLog *consoleLog)
 {
-    auto resource = new Resource(consoleLog, this);
-    resource->setResourceInfo(std::move(info));
+    if (info.typeIdentifier == u"akonadi_google_resource"_s && googleResourceExists(info, consoleLog)) {
+        consoleLog->success(i18n("Resource '%1' is already set up.", info.name.toHtmlEscaped()));
+        return;
+    }
+
+    // Automatic setup disposes of the account configuration before the creation jobs finish.
+    auto resource = new Resource(consoleLog, consoleLog);
+    resource->setResourceInfo(info);
     resource->createResource();
 }
 
