@@ -96,6 +96,16 @@ ecm_finalize_qml_module(accountwizard_static DESTINATION ${KDE_INSTALL_QMLDIR})
 
 ## Binary target
 add_executable(accountwizard main.cpp)
+if(APPLE)
+    set_target_properties(
+        accountwizard
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "Account Wizard"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.accountwizard"
+    )
+endif()
 target_link_libraries(
     accountwizard
     PRIVATE
