@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: accountwizard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:06+0000\n"
+"POT-Creation-Date: 2026-12-28 01:06+0000\n"
 "PO-Revision-Date: 2026-10-29 10:42-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -30,61 +30,66 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "alvarenga@kde.org"
 
-#: accountconfiguration.cpp:192 ispdb/configurationmodel.cpp:144
+#: accountconfiguration.cpp:197 resource.cpp:86
+#, kde-format
+msgid "Resource '%1' is already set up."
+msgstr "O recurso '%1' já está configurado."
+
+#: accountconfiguration.cpp:232 ispdb/configurationmodel.cpp:144
 #, kde-format
 msgctxt "Default name for new email accounts/identities."
 msgid "Unnamed"
 msgstr "Sem nome"
 
-#: accountconfiguration.cpp:203
+#: accountconfiguration.cpp:243
 #, kde-format
 msgctxt "log entry content"
 msgid "Create email identity: %1"
 msgstr "Criar identidade de e-mail: %1"
 
-#: accountconfiguration.cpp:206
+#: accountconfiguration.cpp:246
 #, kde-format
 msgctxt "log entry content"
 msgid "Full name:"
 msgstr "Nome completo:"
 
-#: accountconfiguration.cpp:207
+#: accountconfiguration.cpp:247
 #, kde-format
 msgctxt "log entry content"
 msgid "Primary email address:"
 msgstr "Endereço de e-mail principal:"
 
-#: accountconfiguration.cpp:233
+#: accountconfiguration.cpp:273
 #, kde-format
 msgctxt "log entry content"
 msgid "Mail transport setup completed: %1"
 msgstr "Configuração da conta de transporte concluída: %1"
 
-#: accountconfiguration.cpp:236
+#: accountconfiguration.cpp:276
 #, kde-format
 msgctxt "log entry content"
 msgid "Host:"
 msgstr "Servidor:"
 
-#: accountconfiguration.cpp:237
+#: accountconfiguration.cpp:277
 #, kde-format
 msgctxt "log entry content"
 msgid "Port:"
 msgstr "Porta:"
 
-#: accountconfiguration.cpp:238
+#: accountconfiguration.cpp:278
 #, kde-format
 msgctxt "log entry content"
 msgid "Username:"
 msgstr "Nome de usuário:"
 
-#: accountconfiguration.cpp:240
+#: accountconfiguration.cpp:280
 #, kde-format
 msgctxt "log entry content"
 msgid "Encryption:"
 msgstr "Criptografia:"
 
-#: accountconfiguration.cpp:242
+#: accountconfiguration.cpp:282
 #, kde-format
 msgctxt "log entry content"
 msgid "Authentication:"
@@ -455,11 +460,6 @@ msgstr "Próxima"
 #, kde-format
 msgid "Resource type '%1' is not available."
 msgstr "O tipo de recurso '%1' não está disponível."
-
-#: resource.cpp:86
-#, kde-format
-msgid "Resource '%1' is already set up."
-msgstr "O recurso '%1' já está configurado."
 
 #: resource.cpp:93
 #, kde-format

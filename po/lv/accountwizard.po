@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:06+0000\n"
+"POT-Creation-Date: 2026-12-28 01:06+0000\n"
 "PO-Revision-Date: 2026-12-20 12:40+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -30,61 +30,66 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "einars8@gmail.com, toms.trasuns@posteo.net"
 
-#: accountconfiguration.cpp:192 ispdb/configurationmodel.cpp:144
+#: accountconfiguration.cpp:197 resource.cpp:86
+#, kde-format
+msgid "Resource '%1' is already set up."
+msgstr "Resurss „%1“ jau ir iestatīts."
+
+#: accountconfiguration.cpp:232 ispdb/configurationmodel.cpp:144
 #, kde-format
 msgctxt "Default name for new email accounts/identities."
 msgid "Unnamed"
 msgstr "Nenosaukta"
 
-#: accountconfiguration.cpp:203
+#: accountconfiguration.cpp:243
 #, kde-format
 msgctxt "log entry content"
 msgid "Create email identity: %1"
 msgstr "Izveidot e-pasta identitāti: %1"
 
-#: accountconfiguration.cpp:206
+#: accountconfiguration.cpp:246
 #, kde-format
 msgctxt "log entry content"
 msgid "Full name:"
 msgstr "Pilns vārds:"
 
-#: accountconfiguration.cpp:207
+#: accountconfiguration.cpp:247
 #, kde-format
 msgctxt "log entry content"
 msgid "Primary email address:"
 msgstr "Galvenā e-pasta adrese:"
 
-#: accountconfiguration.cpp:233
+#: accountconfiguration.cpp:273
 #, kde-format
 msgctxt "log entry content"
 msgid "Mail transport setup completed: %1"
 msgstr "Pasta transporta konta iestatīšana ir pabeigta: %1"
 
-#: accountconfiguration.cpp:236
+#: accountconfiguration.cpp:276
 #, kde-format
 msgctxt "log entry content"
 msgid "Host:"
 msgstr "Resursdators:"
 
-#: accountconfiguration.cpp:237
+#: accountconfiguration.cpp:277
 #, kde-format
 msgctxt "log entry content"
 msgid "Port:"
 msgstr "Ports:"
 
-#: accountconfiguration.cpp:238
+#: accountconfiguration.cpp:278
 #, kde-format
 msgctxt "log entry content"
 msgid "Username:"
 msgstr "Lietotājvārds:"
 
-#: accountconfiguration.cpp:240
+#: accountconfiguration.cpp:280
 #, kde-format
 msgctxt "log entry content"
 msgid "Encryption:"
 msgstr "Šifrēšana:"
 
-#: accountconfiguration.cpp:242
+#: accountconfiguration.cpp:282
 #, kde-format
 msgctxt "log entry content"
 msgid "Authentication:"
@@ -453,11 +458,6 @@ msgstr "Tālāk"
 #, kde-format
 msgid "Resource type '%1' is not available."
 msgstr "Resursa tips „%1“ nav pieejams."
-
-#: resource.cpp:86
-#, kde-format
-msgid "Resource '%1' is already set up."
-msgstr "Resurss „%1“ jau ir iestatīts."
 
 #: resource.cpp:93
 #, kde-format

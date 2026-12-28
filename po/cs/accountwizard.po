@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:06+0000\n"
+"POT-Creation-Date: 2026-12-28 01:06+0000\n"
 "PO-Revision-Date: 2026-10-30 00:59+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -31,61 +31,66 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "vit@pelcak.org, tomas.chvatal@gmail.com,libor.filipek@gmail.com"
 
-#: accountconfiguration.cpp:192 ispdb/configurationmodel.cpp:144
+#: accountconfiguration.cpp:197 resource.cpp:86
+#, kde-format
+msgid "Resource '%1' is already set up."
+msgstr "Zdroj '%1' je již nastaven."
+
+#: accountconfiguration.cpp:232 ispdb/configurationmodel.cpp:144
 #, kde-format
 msgctxt "Default name for new email accounts/identities."
 msgid "Unnamed"
 msgstr "Nepojmenované"
 
-#: accountconfiguration.cpp:203
+#: accountconfiguration.cpp:243
 #, kde-format
 msgctxt "log entry content"
 msgid "Create email identity: %1"
 msgstr "Vytvořit poštovní identitu: %1"
 
-#: accountconfiguration.cpp:206
+#: accountconfiguration.cpp:246
 #, kde-format
 msgctxt "log entry content"
 msgid "Full name:"
 msgstr "Celé jméno:"
 
-#: accountconfiguration.cpp:207
+#: accountconfiguration.cpp:247
 #, kde-format
 msgctxt "log entry content"
 msgid "Primary email address:"
 msgstr "Primární e-mailová adresa:"
 
-#: accountconfiguration.cpp:233
+#: accountconfiguration.cpp:273
 #, kde-format
 msgctxt "log entry content"
 msgid "Mail transport setup completed: %1"
 msgstr "Nastavení přenosu pošty bylo dokončeno: %1"
 
-#: accountconfiguration.cpp:236
+#: accountconfiguration.cpp:276
 #, kde-format
 msgctxt "log entry content"
 msgid "Host:"
 msgstr "Hostitel:"
 
-#: accountconfiguration.cpp:237
+#: accountconfiguration.cpp:277
 #, kde-format
 msgctxt "log entry content"
 msgid "Port:"
 msgstr "Port:"
 
-#: accountconfiguration.cpp:238
+#: accountconfiguration.cpp:278
 #, kde-format
 msgctxt "log entry content"
 msgid "Username:"
 msgstr "Uživatelské jméno:"
 
-#: accountconfiguration.cpp:240
+#: accountconfiguration.cpp:280
 #, kde-format
 msgctxt "log entry content"
 msgid "Encryption:"
 msgstr "Šifrování:"
 
-#: accountconfiguration.cpp:242
+#: accountconfiguration.cpp:282
 #, kde-format
 msgctxt "log entry content"
 msgid "Authentication:"
@@ -458,11 +463,6 @@ msgstr "Další"
 #, kde-format
 msgid "Resource type '%1' is not available."
 msgstr "Typ zdroje '%1' není dostupný."
-
-#: resource.cpp:86
-#, kde-format
-msgid "Resource '%1' is already set up."
-msgstr "Zdroj '%1' je již nastaven."
 
 #: resource.cpp:93
 #, kde-format
