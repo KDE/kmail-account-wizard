@@ -164,10 +164,8 @@ void Resource::instanceCreateResult(KJob *job)
     QMap<QString, QVariant>::const_iterator end(mResourceInfo.settings.constEnd());
     for (QMap<QString, QVariant>::const_iterator it = mResourceInfo.settings.constBegin(); it != end; ++it) {
         QString value = it.value().toString();
-        if (it.key() == u"Authentication"_s) {
+        if (it.key() == u"Authentication"_s || it.key() == u"AuthenticationMethod"_s) {
             value = QLatin1StringView(QMetaEnum::fromType<MailTransport::Transport::EnumAuthenticationType>().key(it.value().toInt()));
-        } else if (it.key() == u"Safety"_s) {
-            value = QLatin1StringView(QMetaEnum::fromType<MailTransport::Transport::EnumEncryption>().key(it.value().toInt()));
         } else if (it.key() == u"Password"_s) {
             if (value.isEmpty()) {
                 value = i18nc("Empty password", "Empty");
