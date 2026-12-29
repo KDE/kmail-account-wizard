@@ -84,6 +84,7 @@ void AccountConfiguration::setEmail(const QString &email)
     mMailTransport->setName(u"SMTP (%1)"_s.arg(email));
     mMailTransport->setHost(hostname);
     mMailTransport->setUserName(email);
+    Q_EMIT emailChanged();
 }
 
 QString AccountConfiguration::generateUniqueAccountName() const

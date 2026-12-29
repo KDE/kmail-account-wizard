@@ -76,6 +76,10 @@ void ConfigurationModel::clear()
     beginResetModel();
     m_configurations.clear();
     endResetModel();
+    if (m_hasGroupwareSupport) {
+        m_hasGroupwareSupport = false;
+        Q_EMIT hasGroupwareSupportChanged();
+    }
 }
 
 void ConfigurationModel::setEmailProvider(const EmailProvider &emailProvider)
