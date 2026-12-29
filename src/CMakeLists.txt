@@ -120,6 +120,7 @@ target_link_libraries(
         Qt::Widgets
         Qt::Quick
         Qt::QuickControls2
+        KF6::WindowSystem
 )
 
 if(BUILD_TESTING)

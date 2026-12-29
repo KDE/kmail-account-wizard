@@ -16,8 +16,10 @@
 #include <QIcon>
 #include <QQmlApplicationEngine>
 #include <QQuickStyle>
+#include <QQuickWindow>
 
 #include <KStyleManager>
+#include <KWindowSystem>
 using namespace Qt::Literals::StringLiterals;
 
 int main(int argc, char **argv)
@@ -61,6 +63,15 @@ int main(int argc, char **argv)
     }
 
     QQmlApplicationEngine engine;
+    QObject::connect(&service, &KDBusService::activateRequested, &engine, [&engine](const QStringList &, const QString & /*workingDirectory*/) {
+        const auto rootObjects = engine.rootObjects();
+        for (auto obj : rootObjects) {
+            if (auto view = qobject_cast<QQuickWindow *>(obj)) {
+                KWindowSystem::updateStartupId(view);
+                KWindowSystem::activateWindow(view);
+            }
+        }
+    });
 
     KLocalization::setupLocalizedContext(&engine);
 
