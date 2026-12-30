@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kdepim-runtime-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-29 00:54+0000\n"
-"PO-Revision-Date: 2026-11-03 22:38+0300\n"
+"PO-Revision-Date: 2026-12-29 23:51+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-POOTLE-MTIME: 1413102276.000000\n"
 
 #, kde-format
@@ -387,7 +387,7 @@ msgstr "Giden sunucusu:"
 #: qml/ManualConfigurationPage.qml:262
 #, kde-format
 msgid "Clear text"
-msgstr "Metni temizle"
+msgstr "Düz metin"
 
 #: qml/ManualConfigurationPage.qml:268
 #, kde-format
@@ -458,32 +458,32 @@ msgstr "Sonraki"
 #: resource.cpp:72
 #, kde-format
 msgid "Resource type '%1' is not available."
-msgstr "Özkaynak türü “%1” kullanılabilir değil."
+msgstr "Kaynak türü “%1” kullanılabilir değil."
 
 #: resource.cpp:85
 #, kde-format
 msgid "Resource '%1' is already set up."
-msgstr "Özkaynak türü “%1” hâlihazırda ayarlı."
+msgstr "Kaynak türü “%1” hâlihazırda ayarlı."
 
 #: resource.cpp:92
 #, kde-format
 msgid "Creating resource instance for '%1'..."
-msgstr "“%1” için özkaynak örneği oluşturuluyor…"
+msgstr "“%1” için kaynak örneği oluşturuluyor…"
 
 #: resource.cpp:101
 #, kde-format
 msgid "Failed to create resource instance: %1"
-msgstr "Özkaynak örneği oluşturulamadı: %1"
+msgstr "Kaynak örneği oluşturulamadı: %1"
 
 #: resource.cpp:108
 #, kde-format
 msgid "Configuring resource instance..."
-msgstr "Özkaynak örneği yapılandırılıyor…"
+msgstr "Kaynak örneği yapılandırılıyor…"
 
 #: resource.cpp:112
 #, kde-format
 msgid "Unable to configure resource instance."
-msgstr "Özkaynak örneği yapılandırılamadı."
+msgstr "Kaynak örneği yapılandırılamadı."
 
 #: resource.cpp:131
 #, kde-format
@@ -505,13 +505,13 @@ msgstr "Ayarlar kaydedilemedi: %1"
 #, kde-format
 msgctxt "log entry content"
 msgid "Resource setup completed: %1"
-msgstr "Özkaynak ayarları tamamlandı: %1"
+msgstr "Kaynak ayarları tamamlandı: %1"
 
 #: resource.cpp:162
 #, kde-format
 msgctxt "log entry content"
 msgid "Resource type:"
-msgstr "Özkaynak türü:"
+msgstr "Kaynak türü:"
 
 #: resource.cpp:172
 #, kde-format
