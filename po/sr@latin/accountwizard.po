@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: accountwizard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:06+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2017-05-07 21:01+0200\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -28,71 +28,71 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "caslav.ilic@gmx.net"
 
-#: accountconfiguration.cpp:197 resource.cpp:86
+#: accountconfiguration.cpp:198 resource.cpp:86
 #, kde-format
 msgid "Resource '%1' is already set up."
 msgstr "Resurs „%1“ je već postavljen."
 
-#: accountconfiguration.cpp:232 ispdb/configurationmodel.cpp:144
+#: accountconfiguration.cpp:233 ispdb/configurationmodel.cpp:148
 #, kde-format
 msgctxt "Default name for new email accounts/identities."
 msgid "Unnamed"
 msgstr "bezimeni"
 
-#: accountconfiguration.cpp:243
+#: accountconfiguration.cpp:244
 #, kde-format
 msgctxt "log entry content"
 msgid "Create email identity: %1"
 msgstr ""
 
-#: accountconfiguration.cpp:246
+#: accountconfiguration.cpp:247
 #, fuzzy, kde-format
 #| msgid "Full name:"
 msgctxt "log entry content"
 msgid "Full name:"
 msgstr "Puno ime:"
 
-#: accountconfiguration.cpp:247
+#: accountconfiguration.cpp:248
 #, fuzzy, kde-format
 #| msgid "E-mail address:"
 msgctxt "log entry content"
 msgid "Primary email address:"
 msgstr "Adresa e‑pošte:"
 
-#: accountconfiguration.cpp:273
+#: accountconfiguration.cpp:274
 #, fuzzy, kde-format
 #| msgid "Mail transport account deleted."
 msgctxt "log entry content"
 msgid "Mail transport setup completed: %1"
 msgstr "Nalog za prenos e‑pošte obrisan."
 
-#: accountconfiguration.cpp:276
+#: accountconfiguration.cpp:277
 #, fuzzy, kde-format
 #| msgid "Username:"
 msgctxt "log entry content"
 msgid "Host:"
 msgstr "Korisničko ime:"
 
-#: accountconfiguration.cpp:277
+#: accountconfiguration.cpp:278
 #, kde-format
 msgctxt "log entry content"
 msgid "Port:"
 msgstr ""
 
-#: accountconfiguration.cpp:278
+#: accountconfiguration.cpp:279
 #, fuzzy, kde-format
 #| msgid "Username:"
 msgctxt "log entry content"
 msgid "Username:"
 msgstr "Korisničko ime:"
 
-#: accountconfiguration.cpp:280
+#: accountconfiguration.cpp:281
 #, kde-format
 msgctxt "log entry content"
 msgid "Encryption:"
 msgstr ""
 
-#: accountconfiguration.cpp:282
+#: accountconfiguration.cpp:283
 #, kde-format
 msgctxt "log entry content"
 msgid "Authentication:"
@@ -163,47 +163,47 @@ msgstr "Automatsko podešavanje nađeno."
 msgid "Configuration found in Mozilla FAI Database."
 msgstr "Podešavanje potrage: Mozillina baza"
 
-#: main.cpp:36
+#: main.cpp:38
 #, kde-format
 msgid "Account Assistant"
 msgstr "Asistent naloga"
 
-#: main.cpp:38
+#: main.cpp:40
 #, kde-format
 msgid "Helps setting up PIM accounts"
 msgstr "Pomaže u postavljanju PIM naloga"
 
-#: main.cpp:40
+#: main.cpp:42
 #, fuzzy, kde-format
 #| msgid "(c) 2009-2017 the Akonadi developers"
 msgid "© 2009-2025 the Akonadi developers"
 msgstr "© 2009–2017, programeri Akonadija"
 
-#: main.cpp:43
+#: main.cpp:45
 #, fuzzy, kde-format
 #| msgid "Volker Krause"
 msgctxt "@info:credit"
 msgid "Volker Krause"
 msgstr "Folker Krause"
 
-#: main.cpp:43
+#: main.cpp:45
 #, kde-format
 msgid "Author"
 msgstr "Autor"
 
-#: main.cpp:44
+#: main.cpp:46
 #, fuzzy, kde-format
 #| msgid "Laurent Montel"
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Loren Montel"
 
-#: main.cpp:44 main.cpp:45
+#: main.cpp:46 main.cpp:47
 #, kde-format
 msgid "Maintainer"
 msgstr ""
 
-#: main.cpp:45
+#: main.cpp:47
 #, kde-format
 msgctxt "@info:credit"
 msgid "Carl Schwan"
@@ -540,13 +540,13 @@ msgctxt "log entry content"
 msgid "Resource type:"
 msgstr "Postavljanje resursa završeno."
 
-#: resource.cpp:173
+#: resource.cpp:171
 #, kde-format
 msgctxt "Empty password"
 msgid "Empty"
 msgstr ""
 
-#: resource.cpp:178
+#: resource.cpp:176
 #, kde-format
 msgctxt "label"
 msgid "%1:"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: accountwizard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:06+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -28,66 +28,66 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "sahranbay@gmail.com, gheyret@gmail.com"
 
-#: accountconfiguration.cpp:197 resource.cpp:86
+#: accountconfiguration.cpp:198 resource.cpp:86
 #, kde-format
 msgid "Resource '%1' is already set up."
 msgstr "مەنبە «%1» ئاللىقاچان تەڭشەلگەن."
 
-#: accountconfiguration.cpp:232 ispdb/configurationmodel.cpp:144
+#: accountconfiguration.cpp:233 ispdb/configurationmodel.cpp:148
 #, kde-format
 msgctxt "Default name for new email accounts/identities."
 msgid "Unnamed"
 msgstr "ئاتسىز"
 
-#: accountconfiguration.cpp:243
+#: accountconfiguration.cpp:244
 #, kde-format
 msgctxt "log entry content"
 msgid "Create email identity: %1"
 msgstr "ئېلخەت كىملىكى قۇر: %1"
 
-#: accountconfiguration.cpp:246
+#: accountconfiguration.cpp:247
 #, kde-format
 msgctxt "log entry content"
 msgid "Full name:"
 msgstr "تولۇق ئاتى:"
 
-#: accountconfiguration.cpp:247
+#: accountconfiguration.cpp:248
 #, kde-format
 msgctxt "log entry content"
 msgid "Primary email address:"
 msgstr "ئاساسىي ئېلخەت ئادرېسى:"
 
-#: accountconfiguration.cpp:273
+#: accountconfiguration.cpp:274
 #, kde-format
 msgctxt "log entry content"
 msgid "Mail transport setup completed: %1"
 msgstr ""
 
-#: accountconfiguration.cpp:276
+#: accountconfiguration.cpp:277
 #, kde-format
 msgctxt "log entry content"
 msgid "Host:"
 msgstr "مۇلازىمېتىر:"
 
-#: accountconfiguration.cpp:277
+#: accountconfiguration.cpp:278
 #, kde-format
 msgctxt "log entry content"
 msgid "Port:"
 msgstr "ئېغىز:"
 
-#: accountconfiguration.cpp:278
+#: accountconfiguration.cpp:279
 #, kde-format
 msgctxt "log entry content"
 msgid "Username:"
 msgstr "ئىشلەتكۈچى ئاتى:"
 
-#: accountconfiguration.cpp:280
+#: accountconfiguration.cpp:281
 #, kde-format
 msgctxt "log entry content"
 msgid "Encryption:"
 msgstr "شىفىرلاش:"
 
-#: accountconfiguration.cpp:282
+#: accountconfiguration.cpp:283
 #, kde-format
 msgctxt "log entry content"
 msgid "Authentication:"
@@ -152,44 +152,44 @@ msgstr ""
 msgid "Configuration found in Mozilla FAI Database."
 msgstr ""
 
-#: main.cpp:36
+#: main.cpp:38
 #, kde-format
 msgid "Account Assistant"
 msgstr "ھېسابات ياردەمچىسى"
 
-#: main.cpp:38
+#: main.cpp:40
 #, kde-format
 msgid "Helps setting up PIM accounts"
 msgstr "PIM ھېساباتىنى تەڭشەشكە ياردەملىشىدۇ"
 
-#: main.cpp:40
+#: main.cpp:42
 #, kde-format
 msgid "© 2009-2025 the Akonadi developers"
 msgstr ""
 
-#: main.cpp:43
+#: main.cpp:45
 #, kde-format
 msgctxt "@info:credit"
 msgid "Volker Krause"
 msgstr ""
 
-#: main.cpp:43
+#: main.cpp:45
 #, kde-format
 msgid "Author"
 msgstr "يازغۇچى"
 
-#: main.cpp:44
+#: main.cpp:46
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr ""
 
-#: main.cpp:44 main.cpp:45
+#: main.cpp:46 main.cpp:47
 #, kde-format
 msgid "Maintainer"
 msgstr "ئاسرىغۇچى"
 
-#: main.cpp:45
+#: main.cpp:47
 #, kde-format
 msgctxt "@info:credit"
 msgid "Carl Schwan"
@@ -502,13 +502,13 @@ msgctxt "log entry content"
 msgid "Resource type:"
 msgstr ""
 
-#: resource.cpp:173
+#: resource.cpp:171
 #, kde-format
 msgctxt "Empty password"
 msgid "Empty"
 msgstr "بوش"
 
-#: resource.cpp:178
+#: resource.cpp:176
 #, kde-format
 msgctxt "label"
 msgid "%1:"

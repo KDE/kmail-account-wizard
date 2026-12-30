@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 01:06+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-11-22 00:26+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -27,66 +27,66 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "kde@peremen.name"
 
-#: accountconfiguration.cpp:197 resource.cpp:86
+#: accountconfiguration.cpp:198 resource.cpp:86
 #, kde-format
 msgid "Resource '%1' is already set up."
 msgstr "리소스 '%1'이(가) 이미 설정되었습니다."
 
-#: accountconfiguration.cpp:232 ispdb/configurationmodel.cpp:144
+#: accountconfiguration.cpp:233 ispdb/configurationmodel.cpp:148
 #, kde-format
 msgctxt "Default name for new email accounts/identities."
 msgid "Unnamed"
 msgstr "이름 없음"
 
-#: accountconfiguration.cpp:243
+#: accountconfiguration.cpp:244
 #, kde-format
 msgctxt "log entry content"
 msgid "Create email identity: %1"
 msgstr "이메일 프로필 만들기: %1"
 
-#: accountconfiguration.cpp:246
+#: accountconfiguration.cpp:247
 #, kde-format
 msgctxt "log entry content"
 msgid "Full name:"
 msgstr "전체 이름:"
 
-#: accountconfiguration.cpp:247
+#: accountconfiguration.cpp:248
 #, kde-format
 msgctxt "log entry content"
 msgid "Primary email address:"
 msgstr "주 이메일 주소:"
 
-#: accountconfiguration.cpp:273
+#: accountconfiguration.cpp:274
 #, kde-format
 msgctxt "log entry content"
 msgid "Mail transport setup completed: %1"
 msgstr "메일 전송 설정이 완료됨: %1"
 
-#: accountconfiguration.cpp:276
+#: accountconfiguration.cpp:277
 #, kde-format
 msgctxt "log entry content"
 msgid "Host:"
 msgstr "호스트:"
 
-#: accountconfiguration.cpp:277
+#: accountconfiguration.cpp:278
 #, kde-format
 msgctxt "log entry content"
 msgid "Port:"
 msgstr "포트:"
 
-#: accountconfiguration.cpp:278
+#: accountconfiguration.cpp:279
 #, kde-format
 msgctxt "log entry content"
 msgid "Username:"
 msgstr "사용자 이름:"
 
-#: accountconfiguration.cpp:280
+#: accountconfiguration.cpp:281
 #, kde-format
 msgctxt "log entry content"
 msgid "Encryption:"
 msgstr "암호화:"
 
-#: accountconfiguration.cpp:282
+#: accountconfiguration.cpp:283
 #, kde-format
 msgctxt "log entry content"
 msgid "Authentication:"
@@ -151,44 +151,44 @@ msgstr "well-known 파일에서 설정을 찾았습니다."
 msgid "Configuration found in Mozilla FAI Database."
 msgstr "Mozilla FAI 데이터베이스에서 설정을 찾았습니다."
 
-#: main.cpp:36
+#: main.cpp:38
 #, kde-format
 msgid "Account Assistant"
 msgstr "계정 마법사"
 
-#: main.cpp:38
+#: main.cpp:40
 #, kde-format
 msgid "Helps setting up PIM accounts"
 msgstr "PIM 계정 설정을 도와 줍니다"
 
-#: main.cpp:40
+#: main.cpp:42
 #, kde-format
 msgid "© 2009-2025 the Akonadi developers"
 msgstr "© 2009-2025 the Akonadi developers"
 
-#: main.cpp:43
+#: main.cpp:45
 #, kde-format
 msgctxt "@info:credit"
 msgid "Volker Krause"
 msgstr "Volker Krause"
 
-#: main.cpp:43
+#: main.cpp:45
 #, kde-format
 msgid "Author"
 msgstr "작성자"
 
-#: main.cpp:44
+#: main.cpp:46
 #, kde-format
 msgctxt "@info:credit"
 msgid "Laurent Montel"
 msgstr "Laurent Montel"
 
-#: main.cpp:44 main.cpp:45
+#: main.cpp:46 main.cpp:47
 #, kde-format
 msgid "Maintainer"
 msgstr "관리자"
 
-#: main.cpp:45
+#: main.cpp:47
 #, kde-format
 msgctxt "@info:credit"
 msgid "Carl Schwan"
@@ -504,13 +504,13 @@ msgctxt "log entry content"
 msgid "Resource type:"
 msgstr "리소스 형식:"
 
-#: resource.cpp:173
+#: resource.cpp:171
 #, kde-format
 msgctxt "Empty password"
 msgid "Empty"
 msgstr "비어 있음"
 
-#: resource.cpp:178
+#: resource.cpp:176
 #, kde-format
 msgctxt "label"
 msgid "%1:"
