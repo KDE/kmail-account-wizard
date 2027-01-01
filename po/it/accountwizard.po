@@ -43,7 +43,7 @@ msgstr "Senza nome"
 #, kde-format
 msgctxt "log entry content"
 msgid "Create email identity: %1"
-msgstr "Crea identità di di posta elettronica: %1"
+msgstr "Crea identità di posta elettronica: %1"
 
 #: accountconfiguration.cpp:247
 #, kde-format
